@@ -1,0 +1,23 @@
+const dataProducts = [
+        { id: 1, "title": 'Esprit Ruffle Shirt-1', 'price': 10.64, 'category': 'Women', images: '/images/product-01.jpg',"details":'Lorem ipsum dolor sit amet.' },
+        { id: 2, "title": 'Esprit Ruffle Shirt-2', 'price': 20.64, 'category': 'Women', images: '/images/product-02.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 3, "title": 'Esprit Ruffle Shirt-3', 'price': 30.64, 'category': 'Men', images: '/images/product-03.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 4, "title": 'Esprit Ruffle Shirt-4', 'price': 40.64, 'category': 'Women', images: '/images/product-04.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 5, "title": 'Esprit Ruffle Shirt-5', 'price': 50.64, 'category': 'Women', images: '/images/product-05.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 6, "title": 'Esprit Ruffle Shirt-6', 'price': 60.64, 'category': 'Watches', images: '/images/product-06.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 7, "title": 'Esprit Ruffle Shirt-7', 'price': 70.64, 'category': 'Women', images: '/images/product-07.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 8, "title": 'Esprit Ruffle Shirt-8', 'price': 80.64, 'category': 'Women', images: '/images/product-08.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 9, "title": 'Esprit Ruffle Shirt-9', 'price': 90.64, 'category': 'Shoes', images: '/images/product-09.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 10, "title": 'Esprit Ruffle Shirt-10', 'price': 100.64, 'category': 'Women', images: '/images/product-10.jpg' , "details":'Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet Lorem ipsum dolor sit amet.'},
+        { id: 11, "title": 'Esprit Ruffle Shirt-11', 'price': 110.64, 'category': 'Men', images: '/images/product-11.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 12, "title": 'Esprit Ruffle Shirt-12', 'price': 120.64, 'category': 'Men', images: '/images/product-12.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 13, "title": 'Esprit Ruffle Shirt-13', 'price': 130.64, 'category': 'Women', images: '/images/banner-01.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 14, "title": 'Esprit Ruffle Shirt-14', 'price': 140.64, 'category': 'Men', images: '/images/banner-02.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 15, "title": 'Esprit Ruffle Shirt-15', 'price': 150.64, 'category': 'Men', images: '/images/banner-03.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 16, "title": 'Esprit Ruffle Shirt-16', 'price': 160.64, 'category': 'Women', images: '/images/banner-04.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 17, "title": 'Esprit Ruffle Shirt-17', 'price': 170.64, 'category': 'Men', images: '/images/banner-05.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 18, "title": 'Esprit Ruffle Shirt-18', 'price': 180.64, 'category': 'Bag', images: '/images/banner-06.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 19, "title": 'Esprit Ruffle Shirt-19', 'price': 190.64, 'category': 'Watches', images: '/images/banner-07.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+        { id: 20, "title": 'Esprit Ruffle Shirt-20', 'price': 200.64, 'category': 'Bag', images: '/images/banner-08.jpg' , "details":'Lorem ipsum dolor sit amet.'},
+]
+export default dataProducts;
